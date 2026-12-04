@@ -9,7 +9,7 @@ workflows:
         - 'azure/aks-set-context@v3'
         - 'azure/k8s-bake@v2.4'
         - 'azure/k8s-deploy@v4.9'
-        - 'azure/login@v1.6.1'
+        - 'azure/login@v3.1.0'
         - 'azure/use-kubelogin@v1.1'
         - 'docker/build-push-action@v4.2.1'
         - 'docker/login-action@v2.1.0'
@@ -105,11 +105,6 @@ dependencies:
         commit: 'sha1-bf1ec05e1d736ac4ac70bae889d3ec48c79e2213'
         owner_id: 6844498
         repo_id: 206295157
-    'azure/login@v1.6.1':
-        ref: 'v1.6.1'
-        commit: 'sha1-cb79c773a3cfa27f31f25eb3f677781210c9ce3d'
-        owner_id: 6844498
-        repo_id: 210798615
     'azure/login@v3.1.0':
         ref: 'v3.1.0'
         commit: 'sha1-a641126d1b8aa4d1fa005f4f92df94a3a4c4c906'
