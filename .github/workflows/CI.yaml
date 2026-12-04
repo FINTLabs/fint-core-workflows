@@ -48,7 +48,7 @@ jobs:
           path: ./data/app.jar
 
       - name: Trigger CD
-        uses: peter-evans/repository-dispatch@v2
+        uses: peter-evans/repository-dispatch@v2.1.2
         with:
           token: ${{ secrets.GITHUBACTION_TOKEN }}
           repository: ${{ github.repository }}
